@@ -1,0 +1,258 @@
+{
+ "res": {
+  "greedy": {
+   "d1": [
+    0.10746268656716418,
+    0.0
+   ],
+   "d2": [
+    0.15868263473053892,
+    0.0
+   ],
+   "d3": [
+    0.2072072072072072,
+    0.0
+   ],
+   "oov": [
+    0.003134796238244514,
+    0.0
+   ],
+   "copy5": [
+    0.012084592145015106,
+    0.0
+   ]
+  },
+  "temperature 0.5": {
+   "d1": [
+    0.41653268536055305,
+    0.011487404461378498
+   ],
+   "d2": [
+    0.8497645486106963,
+    0.012669047837103486
+   ],
+   "d3": [
+    0.9797438420953343,
+    0.008526150186101866
+   ],
+   "oov": [
+    0.04352922023040857,
+    0.004290656116812876
+   ],
+   "copy5": [
+    0.0202808964179178,
+    0.003878062897935559
+   ]
+  },
+  "temperature 0.8": {
+   "d1": [
+    0.46570235487939704,
+    0.0035031778052536655
+   ],
+   "d2": [
+    0.9150799783838618,
+    0.0127261030802997
+   ],
+   "d3": [
+    0.9863115856362409,
+    0.007122548768811354
+   ],
+   "oov": [
+    0.06725820565049485,
+    0.019245640096864122
+   ],
+   "copy5": [
+    0.023547592720869395,
+    0.0075585734023924395
+   ]
+  },
+  "temperature 1.0": {
+   "d1": [
+    0.4904982485172195,
+    0.007085963930845263
+   ],
+   "d2": [
+    0.9411347993991207,
+    0.01674231165736162
+   ],
+   "d3": [
+    0.9921894949188816,
+    0.0025839445528564875
+   ],
+   "oov": [
+    0.10627986658397952,
+    0.024017373355121704
+   ],
+   "copy5": [
+    0.024422221619426625,
+    0.009094185161009573
+   ]
+  },
+  "temperature 1.3": {
+   "d1": [
+    0.5589993034353499,
+    0.024296488255423798
+   ],
+   "d2": [
+    0.9622794458487753,
+    0.0070531659096981225
+   ],
+   "d3": [
+    0.998263594495052,
+    0.0013192612137203352
+   ],
+   "oov": [
+    0.25399012643581753,
+    0.017391511229539414
+   ],
+   "copy5": [
+    0.00864655889810891,
+    0.0012391205218184346
+   ]
+  },
+  "top-k 5 (T=1)": {
+   "d1": [
+    0.4460177360924218,
+    0.009685187770487214
+   ],
+   "d2": [
+    0.9119561850858577,
+    0.009442586167494271
+   ],
+   "d3": [
+    0.992061078622482,
+    0.00794346978557503
+   ],
+   "oov": [
+    0.052521218916386364,
+    0.01765591231861686
+   ],
+   "copy5": [
+    0.023090553020866943,
+    0.005436797672694085
+   ]
+  },
+  "top-k 40 (T=1)": {
+   "d1": [
+    0.4979916158351892,
+    0.011699914748508095
+   ],
+   "d2": [
+    0.9401160693754415,
+    0.02030025242460476
+   ],
+   "d3": [
+    0.9913029429752725,
+    0.003829332621106407
+   ],
+   "oov": [
+    0.1052435983648516,
+    0.027390214106603236
+   ],
+   "copy5": [
+    0.02360695664295223,
+    0.008962967460751177
+   ]
+  },
+  "top-p 0.7 (T=1)": {
+   "d1": [
+    0.3926461254957297,
+    0.011446886446886462
+   ],
+   "d2": [
+    0.8750074570346253,
+    0.015064060518605982
+   ],
+   "d3": [
+    0.9749312393382388,
+    0.005276821491054795
+   ],
+   "oov": [
+    0.03297160983802849,
+    0.00967363501740485
+   ],
+   "copy5": [
+    0.03240126757773817,
+    0.0034907902554961387
+   ]
+  },
+  "top-p 0.9 (T=1)": {
+   "d1": [
+    0.49739180550219436,
+    0.02344002112242205
+   ],
+   "d2": [
+    0.9280792070569293,
+    0.010569044292565055
+   ],
+   "d3": [
+    0.989219687478923,
+    0.006583743393475505
+   ],
+   "oov": [
+    0.07541484759368446,
+    0.021133837486677153
+   ],
+   "copy5": [
+    0.021659424776179395,
+    0.006411240786240787
+   ]
+  },
+  "top-p 0.95 (T=1)": {
+   "d1": [
+    0.5120123255619142,
+    0.012017632605867912
+   ],
+   "d2": [
+    0.9428196852290665,
+    0.004710285198090081
+   ],
+   "d3": [
+    0.9919440610546669,
+    0.004090696587190301
+   ],
+   "oov": [
+    0.08930214876816818,
+    0.009095071595071592
+   ],
+   "copy5": [
+    0.027979520504110667,
+    0.009825136612021857
+   ]
+  },
+  "(реальный текст, val)": {
+   "d1": [
+    0.4166666666666667,
+    0.0
+   ],
+   "d2": [
+    0.8407310704960835,
+    0.0
+   ],
+   "d3": [
+    0.9554973821989529,
+    0.0
+   ],
+   "oov": [
+    0.03125,
+    0.0
+   ],
+   "copy5": [
+    0.03684210526315789,
+    0.0
+   ]
+  }
+ },
+ "examples": {
+  "greedy": "ROMEO:\nI will not the stand to the country of the country\nThat the world of the country of the country of the country\nThat the prince of the prince of the country of the country\nThat the prince of the prince of the country of the country\nThat the prince of the prince of the country of the country\nThat the ",
+  "temperature 0.5": "ROMEO:\nTherefore is with the death earth of disgrossess,\nI will give thee thee the poor of life,\nTo him stands the reign of all the friends of the father?\n\nBENVOLIO:\nI'll it is the cheek and the provost.\n\nSICINIUS:\nThat she provost that I can to the flatter of the means.\n\nLADY CAPULET:\nThe stands of his ha",
+  "temperature 0.8": "ROMEO:\nThou must know sell me one means by the gelse,\nAnd of thy hourterself hath think of lies.\n\nPETRUCHIO:\nNo your way we all: my let were and have too well.\n\nRICHARD:\nI men think the Lancaster,\nI cannot a mother plains in this next say,\nAnd of me flattering the meder tongue.\n\nSICINIUS:\nThen so stay you ",
+  "temperature 1.0": "ROMEO:\nThy father hasts: tellow thee hand, in I the father\nAs with than here hear this behell! These is\nstands, your waken man. Well, thou, no; my father?\n\nAUTOLYCUS:\n'Sir, ever the head and muzzer deneman: I\nfearful him-milk moon, he say time of lovel of with the med\nto die.\n\nKING EDWARD IV:\nSir Marcius a",
+  "temperature 1.3": "ROMEO:\nthy fahes kiss'd:\nLestood inexaly young gelse, greep upon his twerer? hath homes\nApells in plaim; that's your wakes\nYour senate; were no mothers! He prost I dain this head.\n\nPETRUCHIO:\nWhy,\nI carrant I, lord plain-filk.\nWoe, he say, if Pomqle flaim, inle in me here,\nAs toinkbury to quEnchet them mar",
+  "top-k 5 (T=1)": "ROMEO:\nThy father thousand wilt thee hand,\nAnd here it in his sight of my leaves,\nWhich is a suit on the plate, along to be all:\nWhat thou, sin my father well stone.\n\nCLARENCE:\nAnd the worn is true the man and to his his fiert,\nThen the heeds of the heavy winted with her she\nThou should not that that I dau",
+  "top-k 40 (T=1)": "ROMEO:\nThy father hasts: tellow thee hand, in I the father\nAs with than here hear this behell! These is\nstands, your waken man. Well, thou, no; my father?\n\nAUTOLYCUS:\n'Sir, ever the head and muzzer deneman: I\nfearful him-milk moon, he say time of lovel of with the med\nto die.\n\nKING EDWARD IV:\nSir Marcius a",
+  "top-p 0.7 (T=1)": "ROMEO:\nThat make the presentle cannot and and where it.\n\nFRIAR LAURENCE:\nThe hath of one is is sonself the person of way,\nHave not all bleaded the father with stone.\n\nSecond Murderer:\nSo it shall be straight my prince is my poor\nSon the matter of love and with the most of heart,\nThe provost that that my ha",
+  "top-p 0.9 (T=1)": "ROMEO:\nThou must there ne'er our foeshest,\nAnd gentle gree our convinted and his head!\n\nESCALUS:\nIf him; that's good well part.\n\nCOMINIUS:\nWell, have so speeak\nA devil'd his head.\n\nPETRUCHIO:\nWhy, I cannot a mother plains in this next\nThe eight delight of with the meders of set,\nSome then for confessions a",
+  "top-p 0.95 (T=1)": "ROMEO:\nThy father hasts: tell him me hand, in I thee, greep\nDesign for means his heaven of lies.\nIf him stands, your wakes man.\n\nCOMINIUS:\nWe never stand we would for me him his gad hear and heart\nI cannot a mother plains in this next\nThe eight delight of with the meders on set in\nbe the heart stort of mar"
+ }
+}
